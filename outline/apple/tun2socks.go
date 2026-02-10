@@ -12,7 +12,7 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
-package tun2socks
+package outlinetun2socks
 
 import (
 	"errors"
